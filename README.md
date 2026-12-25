@@ -1,0 +1,1 @@
+# global-trend-journal.github.io
